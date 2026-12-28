@@ -1,0 +1,9 @@
+torch
+transformers
+sentencepiece
+protobuf
+sentence-transformers
+nltk
+language-tool-python
+rouge-score
+sacrebleu
